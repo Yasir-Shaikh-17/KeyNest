@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* body{
+    background-color: cyan;
+} */
+
+@layer base {
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
+  }
+  input::-webkit-password-reveal-button {
+    display: none;
+  }
+}
+.Toastify__toast-theme--dark .Toastify__progress-bar {
+  background-color: #ffffff !important;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge, Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
